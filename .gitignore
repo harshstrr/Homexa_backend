@@ -1,0 +1,5 @@
+.env
+homexa_temp
+homexa_storage
+alembic
+__pycache__
